@@ -1,41 +1,26 @@
 localizedName: test
 description: nun
 alwaysUnlocked: true
-mesh: [{
-type: SunMesh 
-    divisions: 5
-    octaves: 1
-    persistence: 0.5
-    scl: 2
-    pow: 1
-    mag: 1
-    colorScale: 1.4
-    colors: [
-	  6c66ff,
-    645eff,
-    5d57ff,
-    4942ff, 
-    ]}
+mesh: [
   {
     //water
     type: NoiseMesh
     divisions: 5
     radius: 0.765
     seed: 94
-    colorScale: 1.4
     color1: a29eff
     color2: a29eff
     octaves: 6
     persistence: 0.6
   }
   {
-    //landssssss
+    //bloodcrystal
     type: NoiseMesh
     divisions: 5
     radius: 0.76
     seed: 97
-    color1: a29eff
-    color2: a29eff
+    color1: e88484
+    color2: b56767
     octaves: 6
     persistence: 0.6
   }]
