@@ -11,13 +11,22 @@ type: SunMesh
     mag: 1
     colorScale: 1.3
     colors: [
-	  6b91b5,
-    4f789e,
-    345c82,
-    234a6e,
-    
+	  312dba,
+    28249e,
+    24208c,
+    1d1a75, 
     ]}
-]
+  {
+    //water
+    type: NoiseMesh
+    divisions: 5
+    radius: 1
+    seed: 94
+    color1: 635fc7
+    color2: 4e47ff
+    octaves: 6
+    persistence: 0.6
+  }]
 generator: {
   octaves: 4
   persistence: 0.52
