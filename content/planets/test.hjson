@@ -9,7 +9,7 @@ type: SunMesh
     scl: 2
     pow: 1
     mag: 1
-    colorScale: 1
+    colorScale: 1.2
     colors: [
 	  6b91b5,
     4f789e,
