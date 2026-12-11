@@ -11,10 +11,10 @@ type: SunMesh
     mag: 1
     colorScale: 1.0
     colors: [
-	  312dba,
-    28249e,
-    24208c,
-    1d1a75, 
+	  6c66ff,
+    645eff,
+    5d57ff,
+    4942ff, 
     ]}
   {
     //water
@@ -22,8 +22,8 @@ type: SunMesh
     divisions: 5
     radius: 0.76
     seed: 94
-    color1: 5650fa
-    color2: 5650fa
+    color1: a29eff
+    color2: a29eff
     octaves: 6
     persistence: 0.6
   }]
