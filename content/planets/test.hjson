@@ -25,7 +25,7 @@ type: SunMesh
     color1: 635fc7
     color2: 4e47ff
     octaves: 6
-    persistence: 0.6
+    persistence: 1
   }]
 generator: {
   octaves: 4
