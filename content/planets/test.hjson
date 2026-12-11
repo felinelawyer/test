@@ -8,8 +8,8 @@ mesh: [
     divisions: 6
     radius: 0.765
     seed: 94
-    color1: 423FA7
-    color2: 423FA7
+    color1: 928fff
+    color2: adabff
     octaves: 7
     persistence: 0.7
   }
