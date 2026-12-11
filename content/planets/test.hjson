@@ -20,8 +20,19 @@ type: SunMesh
     //water
     type: NoiseMesh
     divisions: 5
-    radius: 0.76
+    radius: 1
     seed: 94
+    color1: a29eff
+    color2: a29eff
+    octaves: 6
+    persistence: 0.6
+  }
+  {
+    //landssssss
+    type: NoiseMesh
+    divisions: 5
+    radius: 0.76
+    seed: 97
     color1: a29eff
     color2: a29eff
     octaves: 6
