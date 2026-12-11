@@ -8,10 +8,10 @@ mesh: {
     mag: 1.4
     colorScale: 1.2
     colors: [
-        FF8400,
-        FF9400,
-        FFA500,
-        FFBB00,
+        8bfce2,
+        a5f0de,
+        c4f2e8,
+        dff5f0,
     ]
 }
 radius: 8
