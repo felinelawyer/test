@@ -9,9 +9,9 @@ mesh: [
     radius: 0.765
     seed: 94
     color1: 928fff
-    color2: adabff
-    octaves: 7
-    persistence: 0.7
+    color2: 928fff
+    octaves: 5
+    persistence: 0.6
   }
   {
     //bloodsand
