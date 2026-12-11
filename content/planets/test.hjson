@@ -5,13 +5,13 @@ mesh: [
   {
     //water
     type: NoiseMesh
-    divisions: 5
+    divisions: 4
     radius: 0.765
     seed: 94
     color1: 423FA7
     color2: 423FA7
-    octaves: 6
-    persistence: 0.6
+    octaves: 3
+    persistence: 0.4
   }
   {
     //bloodcrystal
