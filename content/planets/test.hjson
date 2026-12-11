@@ -9,7 +9,7 @@ type: SunMesh
     scl: 2
     pow: 1
     mag: 1
-    colorScale: 1.0
+    colorScale: 1.4
     colors: [
 	  6c66ff,
     645eff,
@@ -20,8 +20,9 @@ type: SunMesh
     //water
     type: NoiseMesh
     divisions: 5
-    radius: 1
+    radius: 0.765
     seed: 94
+    colorScale: 1.4
     color1: a29eff
     color2: a29eff
     octaves: 6
