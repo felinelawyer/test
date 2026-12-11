@@ -8,10 +8,11 @@ mesh: {
     mag: 1.4
     colorScale: 1.2
     colors: [
-        8bfce2,
-        a5f0de,
-        c4f2e8,
-        dff5f0,
+        00fcc2,
+        19fac5,
+        47ffd4,
+        5dfcd7,
+        6efad9,
     ]
 }
 radius: 8
