@@ -22,10 +22,10 @@ type: SunMesh
     divisions: 5
     radius: 0.76
     seed: 94
-    color1: 635fc7
-    color2: 4e47ff
+    color1: 5650fa
+    color2: 5650fa
     octaves: 6
-    persistence: 1
+    persistence: 0.6
   }]
 generator: {
   octaves: 4
